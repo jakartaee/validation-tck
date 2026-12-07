@@ -131,7 +131,7 @@
 
         <!-- Asciidoctor -->
         <hibernate-asciidoctor-theme.version>6.1.5.Final</hibernate-asciidoctor-theme.version>
-        <asciidoctorj-pdf.version>2.3.27</asciidoctorj-pdf.version>
+        <asciidoctorj-pdf.version>2.3.28</asciidoctorj-pdf.version>
 
         <beanvalidation-tck-parent.basedir>${project.basedir}</beanvalidation-tck-parent.basedir>
 
